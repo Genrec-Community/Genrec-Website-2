@@ -66,7 +66,7 @@ export default function HomePage() {
                 <Arrow />
               </Link>
               <Link className="text-link" href="/crm">
-                GenrecAI CRM, from ₹20,000
+                See GenrecAI CRM
               </Link>
             </div>
           </div>
@@ -90,18 +90,18 @@ export default function HomePage() {
             <li>Share invoices on WhatsApp</li>
             <li>Won deal to invoice in one tap</li>
           </ul>
-          <p className="crm-band__price">
-            <span>From</span> ₹20,000
-          </p>
           <div className="crm-band__actions">
-            <Link href="/crm" className="btn svc-hero__cta" data-fill>
+            <a className="btn svc-hero__cta" href={crm.whatsapp.href} target="_blank" rel="noopener noreferrer" data-fill>
               <span className="btn__fill" aria-hidden="true" />
-              <span>See GenrecAI CRM</span>
+              <span>Book a free demo</span>
               <Arrow />
-            </Link>
-            <a className="text-link" href={crm.whatsapp.href} target="_blank" rel="noopener noreferrer">
-              Book a demo on WhatsApp
             </a>
+            <a className="text-link" href={crm.phone.href}>
+              Call {crm.phone.number}
+            </a>
+            <Link className="text-link" href="/crm">
+              See GenrecAI CRM
+            </Link>
           </div>
         </div>
         <div className="crm-band__media" data-reveal="up">

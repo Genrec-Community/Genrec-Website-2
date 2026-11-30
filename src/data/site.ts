@@ -58,7 +58,8 @@ export const site = {
   location: 'Tamil Nadu, India',
   foundingDate: '2023',
   socials: [{ label: 'LinkedIn', href: 'https://www.linkedin.com/company/genrecai' }],
-  whatsapp: { label: 'WhatsApp +91 99403 64142', href: 'https://wa.me/919940364142' },
+  whatsapp: { label: 'WhatsApp +91 99403 64142', href: 'https://wa.me/919940364142?text=' + encodeURIComponent('Hi GenrecAI, I would like to book a meeting.') },
+  phone: { label: '+91 99403 64142', href: 'tel:+919940364142' },
 };
 
 export const founders = [
@@ -83,7 +84,6 @@ export const nav = [
   { label: 'CRM', href: '/crm' },
   { label: 'Services', href: '/services' },
   { label: 'Work', href: '/work' },
-  { label: 'Pricing', href: '/pricing' },
   { label: 'Studio', href: '/studio' },
 ];
 
@@ -280,7 +280,7 @@ export const services: Service[] = [
     fit: ['Sales teams living in spreadsheets', 'Businesses outgrowing a generic CRM', 'Teams with a process no off-the-shelf tool fits'],
     proof: ['genrecai-crm', 'vsb-feedback'],
     faqs: [
-      { q: 'Can we start with something ready-made?', a: 'Yes. GenrecAI CRM covers GST billing, collections, attendance and a full sales CRM from ₹20,000. We customise it from there, or build from scratch when the process needs it.' },
+      { q: 'Can we start with something ready-made?', a: 'Yes. GenrecAI CRM covers GST billing, collections, attendance and a full sales CRM out of the box. We customise it from there, or build from scratch when the process needs it.' },
       { q: 'Why not just use an existing CRM?', a: 'If one fits, use it. We build custom when your process does not fit, or per-seat pricing stops making sense.' },
       { q: 'Can you move our existing data?', a: 'Yes. We import spreadsheets and exports, catch duplicates and check the totals with you.' },
       { q: 'Do we own it?', a: 'Yes. The code, the data and the hosting account are yours.' },
@@ -329,10 +329,10 @@ export const projects: Project[] = [
     year: 2026,
     tagline: 'Your whole business. One app.',
     summary:
-      'GST billing, collections, expenses, attendance and a full sales CRM in one app, on phone and computer. Fourteen modules, each a switch. From ₹20,000.',
+      'GST billing, collections, expenses, attendance and a full sales CRM in one app, on phone and computer. Fourteen modules, each a switch, set up for you by our team.',
     role: 'Product, design, engineering, support',
     stack: 'React · TypeScript · Postgres · Supabase · Vercel',
-    status: 'Live · From ₹20,000',
+    status: 'Live · Demos open',
     live: { label: 'Open the app', href: 'https://crm.genrecai.com' },
     accent: '#e23a1f',
     accentRgb: '226, 58, 31',

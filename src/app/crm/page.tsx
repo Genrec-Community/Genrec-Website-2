@@ -3,13 +3,14 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Arrow } from '@/components/Arrow';
 import { BrowserFrame, PhoneFrame } from '@/components/BrowserFrame';
+import { ContactOptions } from '@/components/ContactOptions';
 import { JsonLd } from '@/components/JsonLd';
 import PageReady from '@/components/PageReady';
 import { crm } from '@/data/crm';
 import { site } from '@/data/site';
 
 const description =
-  'GenrecAI CRM: GST billing, collections, expenses, attendance and a full sales CRM in one app for Indian businesses. Fourteen modules, pay only for what you switch on. From ₹20,000.';
+  'GenrecAI CRM: GST billing, collections, expenses, attendance and a full sales CRM in one app for Indian businesses. Fourteen modules, pay only for what you switch on. Book a free demo.';
 
 export const metadata: Metadata = {
   title: 'GenrecAI CRM: GST billing and sales CRM',
@@ -35,12 +36,6 @@ const schema = {
   url: `${site.url}/crm`,
   description,
   publisher: { '@type': 'Organization', name: site.name, url: site.url },
-  offers: {
-    '@type': 'AggregateOffer',
-    priceCurrency: 'INR',
-    lowPrice: '20000',
-    highPrice: '65000',
-  },
 };
 
 export default function CrmPage() {
@@ -63,7 +58,7 @@ export default function CrmPage() {
             <div className="crm-hero__actions" data-reveal="fade" data-intro data-delay="0.25">
               <a className="btn svc-hero__cta" href={crm.whatsapp.href} target="_blank" rel="noopener noreferrer" data-fill>
                 <span className="btn__fill" aria-hidden="true" />
-                <span>Book a demo on WhatsApp</span>
+                <span>Book a free demo</span>
                 <Arrow />
               </a>
               <a className="crm-hero__signin" href={crm.appUrl}>
@@ -72,7 +67,7 @@ export default function CrmPage() {
               </a>
             </div>
             <p className="crm-hero__price" data-reveal="fade" data-intro data-delay="0.3">
-              <span>From</span> ₹20,000 <span>· <Link href="/pricing">See all prices</Link></span>
+              <span>Or call us:</span> <a href={crm.phone.href}>{crm.phone.number}</a>
             </p>
           </div>
           <div className="crm-hero__media" data-reveal="fade" data-intro data-delay="0.2">
@@ -166,30 +161,18 @@ export default function CrmPage() {
         </div>
       </section>
 
-      <section className="svc-section" aria-labelledby="price-title">
+      <section className="svc-section" aria-labelledby="book-title">
         <div className="section-head">
-          <p className="label section-head__label">06 / Pricing</p>
-          <h2 className="section-head__title" id="price-title" data-reveal="up">
-            Pay for what you switch on<span className="dot">.</span>
+          <p className="label section-head__label">06 / Book a demo</p>
+          <h2 className="section-head__title" id="book-title" data-reveal="up">
+            See it on your own phone<span className="dot">.</span>
           </h2>
-          <p className="section-head__note">{crm.pricing.small}</p>
+          <p className="section-head__note">
+            We show you GenrecAI CRM with your kind of business, answer every question, and send a quote for exactly
+            the modules you need.
+          </p>
         </div>
-        <div className="price-plans">
-          {crm.pricing.plans.map((p) => (
-            <div className={`price-plan ${p.featured ? 'price-plan--featured' : ''}`} key={p.name} data-reveal="up">
-              <p className="label">{p.name}</p>
-              <h3>{p.label}</h3>
-              <p className="price-plan__price">{p.price}</p>
-              <p className="price-plan__note">{p.note}</p>
-            </div>
-          ))}
-        </div>
-        <div className="crm-price-foot">
-          <Link href="/pricing" className="text-link text-link--big arrow-link">
-            Module prices and monthly plan
-            <Arrow />
-          </Link>
-        </div>
+        <ContactOptions />
       </section>
 
       <section className="svc-section svc-section--dark" aria-labelledby="start-title">
@@ -241,10 +224,8 @@ export default function CrmPage() {
       <section className="work-end">
         <p className="label">Next</p>
         <p className="work-end__line">
-          See it on your own phone, with your kind of business.{' '}
-          <a href={crm.whatsapp.href} target="_blank" rel="noopener noreferrer">
-            WhatsApp {crm.whatsapp.number}
-          </a>
+          Ready when you are.{' '}
+          <a href={crm.phone.href}>Call {crm.phone.number}</a>
         </p>
         <Link href="/services/custom-crm" className="text-link arrow-link">
           Need it custom?

@@ -10,8 +10,9 @@ export const crm = {
     'GST invoices, payments, expenses, staff attendance and sales follow-ups, on your phone and your computer. Built in Trichy for businesses across Tamil Nadu.',
   whatsapp: {
     number: '+91 99403 64142',
-    href: 'https://wa.me/919940364142?text=' + encodeURIComponent('Hi GenrecAI, I would like a demo of GenrecAI CRM.'),
+    href: 'https://wa.me/919940364142?text=' + encodeURIComponent('Hi GenrecAI, I would like to book a demo of GenrecAI CRM.'),
   },
+  phone: { number: '+91 99403 64142', href: 'tel:+919940364142' },
   facts: [
     { value: '14', label: 'modules, each a switch' },
     { value: '3', label: 'roles: owner, manager, staff' },
@@ -79,33 +80,6 @@ export const crm = {
     { title: 'Your team signs in', text: 'On phone or computer, and we show them how.' },
     { title: 'We stay with you', text: 'Questions and changes over call or WhatsApp.' },
   ],
-  pricing: {
-    plans: [
-      {
-        name: 'Starter',
-        label: 'GST billing',
-        price: '₹20,000',
-        note: 'Starting price. GST invoices, reports, payments and expenses, then add modules as you grow.',
-      },
-      {
-        name: 'Full package',
-        label: 'All 14 modules',
-        price: '₹60,000–65,000',
-        note: 'Billing and GST, money, team and the full sales CRM, in your brand.',
-        featured: true,
-      },
-    ],
-    modules: [
-      { name: 'Billing & GST invoices', price: '₹12,000' },
-      { name: 'GST reports & exports', price: '₹3,000' },
-      { name: 'Expenses', price: '₹2,000' },
-      { name: 'Team & logins + Attendance', price: '₹10,000' },
-      { name: 'Other modules', price: 'On request' },
-    ],
-    monthly: { upfront: '₹5,000 upfront', amc: '+ ₹2,500 AMC / year' },
-    small:
-      'Your final price depends on the modules you switch on and how many people will sign in. Tell us what you need and we will send a quote for exactly that.',
-  },
   faqs: [
     { q: 'Do I need to install anything?', a: 'No. It opens in the browser on any phone or computer. Your team signs in at your company’s own link.' },
     { q: 'Is it GST compliant?', a: 'Invoices carry HSN/SAC, GST rate and a tax summary, numbered per financial year. GSTR-1 style tables export to Excel for your accountant.' },
@@ -115,4 +89,3 @@ export const crm = {
   ],
 };
 
-export const crmMinPrice = crm.pricing.plans[0].price;

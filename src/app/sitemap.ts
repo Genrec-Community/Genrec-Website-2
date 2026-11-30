@@ -20,10 +20,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       images: [`${site.url}/crm/home.jpg`],
     },
     {
-      url: `${site.url}/pricing`,
+      url: `${site.url}/contact`,
       lastModified,
       changeFrequency: 'monthly',
-      priority: 0.9,
+      priority: 0.85,
     },
     {
       url: `${site.url}/services`,
