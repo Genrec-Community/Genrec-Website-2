@@ -60,7 +60,7 @@ export default function WorkPage() {
           </h1>
           <div className="work-hero__side">
             <p className="work-hero__note" data-reveal="up" data-intro data-delay="0.15">
-              Two products we run ourselves, two open-source tools anyone can fork, and the client
+              Three products we run ourselves, two open-source tools anyone can fork, and the client
               systems and experiments that taught us how to build them.
             </p>
             <dl className="work-hero__stats" data-reveal="fade" data-intro data-delay="0.3">

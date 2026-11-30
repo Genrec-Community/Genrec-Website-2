@@ -22,6 +22,9 @@ export function Footer() {
               {item.label}
             </Link>
           ))}
+          <a href={site.whatsapp.href} target="_blank" rel="noopener noreferrer">
+            WhatsApp
+          </a>
           <a href={site.socials[0].href} target="_blank" rel="noopener noreferrer">
             LinkedIn
           </a>

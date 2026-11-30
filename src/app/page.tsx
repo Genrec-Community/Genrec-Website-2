@@ -6,6 +6,8 @@ import { JsonLd } from '@/components/JsonLd';
 import PageReady from '@/components/PageReady';
 import { LoadBeam } from '@/components/LoadBeam';
 import { WorkIndex } from '@/components/WorkIndex';
+import { BrowserFrame } from '@/components/BrowserFrame';
+import { crm } from '@/data/crm';
 import { founders, otherWork, projects, services, site } from '@/data/site';
 import { homeSchema } from '@/lib/seo';
 
@@ -55,7 +57,7 @@ export default function HomePage() {
           <div className="hero__foot">
             <p className="hero__lede" data-reveal="up" data-intro data-delay="0.3">
               {site.name} is a software and AI studio. We build stunning websites, custom software,
-              AI workflows, AI agents and CRMs, and we run our own products.
+              AI workflows, AI agents and CRMs, and we run our own products, starting with GenrecAI CRM.
             </p>
             <div className="hero__actions" data-reveal="fade" data-intro data-delay="0.45">
               <Link href="/work" className="btn btn--accent" data-fill>
@@ -63,14 +65,53 @@ export default function HomePage() {
                 <span>See the work</span>
                 <Arrow />
               </Link>
-              <a className="text-link" href={`mailto:${site.email}`}>
-                Start a project
-              </a>
+              <Link className="text-link" href="/crm">
+                GenrecAI CRM, from ₹20,000
+              </Link>
             </div>
           </div>
         </div>
 
         <LoadBeam />
+      </section>
+
+      <section className="crm-band" aria-labelledby="crm-band-title">
+        <div className="crm-band__copy">
+          <p className="label">00 / Our product</p>
+          <h2 className="crm-band__title" id="crm-band-title" data-reveal="up">
+            GenrecAI CRM<span className="dot">.</span>
+          </h2>
+          <p className="crm-band__lede" data-reveal="up">
+            GST billing, collections, expenses, attendance and a full sales CRM in one app, on phone and
+            computer. Fourteen modules. Pay only for the ones you switch on.
+          </p>
+          <ul className="crm-band__chips" aria-label="Highlights">
+            <li>CGST, SGST, IGST done for you</li>
+            <li>Share invoices on WhatsApp</li>
+            <li>Won deal to invoice in one tap</li>
+          </ul>
+          <p className="crm-band__price">
+            <span>From</span> ₹20,000
+          </p>
+          <div className="crm-band__actions">
+            <Link href="/crm" className="btn svc-hero__cta" data-fill>
+              <span className="btn__fill" aria-hidden="true" />
+              <span>See GenrecAI CRM</span>
+              <Arrow />
+            </Link>
+            <a className="text-link" href={crm.whatsapp.href} target="_blank" rel="noopener noreferrer">
+              Book a demo on WhatsApp
+            </a>
+          </div>
+        </div>
+        <div className="crm-band__media" data-reveal="up">
+          <BrowserFrame
+            src="/crm/home.jpg"
+            alt="GenrecAI CRM home screen with sales against yesterday and last month"
+            url={`${crm.appHost}/yourcompany`}
+            sizes="(max-width: 900px) 100vw, 55vw"
+          />
+        </div>
       </section>
 
       <section className="capabilities" id="capabilities" aria-labelledby="capabilities-title">
@@ -168,7 +209,7 @@ export default function HomePage() {
             depended on<span className="dot">.</span>
           </h2>
           <p className="section-head__note">
-            Two products we run ourselves, two open-source tools anyone can fork, and the client
+            Three products we run ourselves, two open-source tools anyone can fork, and the client
             systems and experiments in between. Each one tested against the day it was built for.
           </p>
         </div>

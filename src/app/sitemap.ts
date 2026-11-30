@@ -13,6 +13,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       images: [`${site.url}/og.png`],
     },
     {
+      url: `${site.url}/crm`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.95,
+      images: [`${site.url}/crm/home.jpg`],
+    },
+    {
+      url: `${site.url}/pricing`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    },
+    {
       url: `${site.url}/services`,
       lastModified,
       changeFrequency: 'monthly',
