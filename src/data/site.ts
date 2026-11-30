@@ -53,11 +53,13 @@ export const site = {
   url: 'https://www.genrecai.com',
   domain: 'genrecai.com',
   description:
-    'GenrecAI (GenRec AI) is a software and AI studio in Tamil Nadu, India. We build stunning websites, custom software, AI workflows, AI agents and custom CRMs, and ship our own products: Tabble, LuminaIQ, SelectStar and HailBrowser.',
+    'GenrecAI (GenRec AI) is a software and AI studio in Tamil Nadu, India. We build stunning websites, custom software, AI workflows, AI agents and custom CRMs, and ship our own products: GenrecAI CRM, Tabble, LuminaIQ, SelectStar and HailBrowser.',
   email: 'contact@genrecai.com',
   location: 'Tamil Nadu, India',
   foundingDate: '2023',
   socials: [{ label: 'LinkedIn', href: 'https://www.linkedin.com/company/genrecai' }],
+  whatsapp: { label: 'WhatsApp +91 99403 64142', href: 'https://wa.me/919940364142?text=' + encodeURIComponent('Hi GenrecAI, I would like to book a meeting.') },
+  phone: { label: '+91 99403 64142', href: 'tel:+919940364142' },
 };
 
 export const founders = [
@@ -79,6 +81,7 @@ export const founders = [
 ];
 
 export const nav = [
+  { label: 'CRM', href: '/crm' },
   { label: 'Services', href: '/services' },
   { label: 'Work', href: '/work' },
   { label: 'Studio', href: '/studio' },
@@ -275,8 +278,9 @@ export const services: Service[] = [
       { title: 'Train and stay', text: 'A short session for the team, then we watch the first month.' },
     ],
     fit: ['Sales teams living in spreadsheets', 'Businesses outgrowing a generic CRM', 'Teams with a process no off-the-shelf tool fits'],
-    proof: ['vsb-feedback', 'tabble'],
+    proof: ['genrecai-crm', 'vsb-feedback'],
     faqs: [
+      { q: 'Can we start with something ready-made?', a: 'Yes. GenrecAI CRM covers GST billing, collections, attendance and a full sales CRM out of the box. We customise it from there, or build from scratch when the process needs it.' },
       { q: 'Why not just use an existing CRM?', a: 'If one fits, use it. We build custom when your process does not fit, or per-seat pricing stops making sense.' },
       { q: 'Can you move our existing data?', a: 'Yes. We import spreadsheets and exports, catch duplicates and check the totals with you.' },
       { q: 'Do we own it?', a: 'Yes. The code, the data and the hosting account are yours.' },
@@ -316,6 +320,76 @@ export const needs = [
 ];
 
 export const projects: Project[] = [
+  {
+    slug: 'genrecai-crm',
+    kind: 'product',
+    title: 'GenrecAI CRM',
+    wordmark: 'GenrecAI CRM',
+    sector: 'Business / GST billing + CRM',
+    year: 2026,
+    tagline: 'Your whole business. One app.',
+    summary:
+      'GST billing, collections, expenses, attendance and a full sales CRM in one app, on phone and computer. Fourteen modules, each a switch, set up for you by our team.',
+    role: 'Product, design, engineering, support',
+    stack: 'React · TypeScript · Postgres · Supabase · Vercel',
+    status: 'Live · Demos open',
+    live: { label: 'Open the app', href: 'https://crm.genrecai.com' },
+    accent: '#e23a1f',
+    accentRgb: '226, 58, 31',
+    accentInk: '#1a0805',
+    cover: {
+      src: '/crm/home.jpg',
+      alt: 'GenrecAI CRM home screen with today against yesterday and monthly sales charts',
+      caption: 'GenrecAI CRM / home',
+      frame: 'browser',
+    },
+    mobile: '/crm/m-home.jpg',
+    featured: true,
+    metrics: [
+      { value: '14', label: 'modules, each a switch' },
+      { value: '3', label: 'roles: owner, manager, staff' },
+      { value: '0', label: 'servers for the customer to run' },
+      { value: '1', label: 'tap from won deal to invoice' },
+    ],
+    sections: [
+      {
+        kicker: '01 / The problem',
+        title: 'Bills in one notebook. Leads on scraps of paper.',
+        body:
+          'Small businesses in Tamil Nadu run on a billing tool, a notebook of dues, a WhatsApp group for attendance and a salesperson’s memory. Nothing talks to anything else, and the owner cannot see today’s numbers without going back to the shop.',
+      },
+      {
+        kicker: '02 / The build',
+        title: 'Fourteen switches, one app.',
+        body:
+          'Every feature is a module the owner switches on: GST invoices, reports, collections, expenses, attendance, then contacts, pipeline, calling, email sequences and sales reports. The sales side feeds the billing side, so a won deal becomes an invoice in one tap.',
+        points: [
+          'CGST, SGST or IGST chosen from the customer’s state, invoice numbers per financial year.',
+          'Owner, manager and staff roles, each seeing only what they should.',
+          'Your name, logo and colour on every screen, invoice and sign-in link.',
+        ],
+      },
+      {
+        kicker: '03 / The interface',
+        title: 'Built for the counter, not the boardroom.',
+        body:
+          'The same screens work on a phone at the counter and a laptop in the office. Home opens on today against yesterday, green when you are up and red when you are down. One search box finds any customer, invoice or deal.',
+      },
+      {
+        kicker: '04 / The result',
+        title: 'Live with paying businesses.',
+        body:
+          'GenrecAI CRM runs in production at crm.genrecai.com. New businesses are set up by the team in days, with their GST details, logo and staff logins ready before the first sign-in.',
+      },
+    ],
+    gallery: [
+      { src: '/crm/invoice.jpg', alt: 'A GST tax invoice', caption: 'Invoice / print, PDF, WhatsApp', frame: 'browser' },
+      { src: '/crm/pipeline.jpg', alt: 'The sales pipeline board', caption: 'Pipeline / Lead to Won', frame: 'browser' },
+      { src: '/crm/m-invoice.jpg', alt: 'GenrecAI CRM on a phone', caption: 'At the counter, on a phone', frame: 'phone' },
+    ],
+    outcome:
+      'Businesses bill, collect, track staff and chase sales from one app, and pay only for the modules they switch on.',
+  },
   {
     slug: 'tabble',
     kind: 'product',
@@ -762,7 +836,7 @@ export const projectGroups: { kind: ProjectKind; label: string; title: string; n
     kind: 'product',
     label: 'Products',
     title: 'Our products',
-    note: 'Software we build, run and sell ourselves.',
+    note: 'Software we build, run and sell ourselves. GenrecAI CRM, Tabble and LuminaIQ.',
   },
   {
     kind: 'open-source',

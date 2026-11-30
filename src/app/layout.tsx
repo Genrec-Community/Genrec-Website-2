@@ -3,6 +3,7 @@ import '@/styles/tokens.css';
 import '@/styles/engine.css';
 import '@/styles/site.css';
 import '@/styles/redesign.css';
+import '@/styles/product.css';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { JsonLd } from '@/components/JsonLd';

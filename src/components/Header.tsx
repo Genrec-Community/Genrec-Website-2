@@ -126,10 +126,10 @@ export function Header() {
               {item.label}
             </Link>
           ))}
-          <a className="nav-cta" href={`mailto:${site.email}`}>
-            Start a project
+          <Link className="nav-cta" href="/contact">
+            Book a meeting
             <span className="nav-cta__dot" aria-hidden="true" />
-          </a>
+          </Link>
         </nav>
         <button
           ref={buttonRef}
@@ -162,12 +162,13 @@ export function Header() {
               <span className="menu__line">{item.label}</span>
             </Link>
           ))}
-          <a href={`mailto:${site.email}`} onClick={() => setOpen(false)}>
-            <span className="menu__line">Start a project</span>
-          </a>
+          <Link href="/contact" onClick={() => setOpen(false)}>
+            <span className="menu__line">Book a meeting</span>
+          </Link>
         </div>
         <div className="menu__foot">
           <span>{site.location}</span>
+          <a href={site.phone.href}>Call {site.phone.label}</a>
           <a href={`mailto:${site.email}`}>{site.email}</a>
           <a href={site.socials[0].href} target="_blank" rel="noopener noreferrer">
             LinkedIn

@@ -13,15 +13,19 @@ export function Footer() {
         </a>
         <p className="footer__note">A sentence is enough. We will ask the rest.</p>
         <div className="footer__meta">
-          <a className="footer__cta" href={`mailto:${site.email}`}>
-            Start a project
+          <Link className="footer__cta" href="/contact">
+            Book a meeting
             <Arrow />
-          </a>
+          </Link>
+          <a href={site.phone.href}>Call {site.phone.label}</a>
           {nav.map((item) => (
             <Link key={item.href} href={item.href}>
               {item.label}
             </Link>
           ))}
+          <a href={site.whatsapp.href} target="_blank" rel="noopener noreferrer">
+            WhatsApp
+          </a>
           <a href={site.socials[0].href} target="_blank" rel="noopener noreferrer">
             LinkedIn
           </a>
